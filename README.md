@@ -11,16 +11,11 @@ Package will be built at least once a month with a Github Action to ensure lates
 
 Dockerhub Image: https://hub.docker.com/r/krosan89/node-rust
 
-## Build Image Manually
-### Node 18
-```
-docker build --progress plain -t krosan89/node-rust:18 .
-docker push krosan89/node-rust:18
-```
+## Available Tags
 
-### Node 20
+| Node | Tags |
+| ---- | ---- |
+| 26 | `26`, `26-bookworm`, `26-trixie` |
+| 24 | `24`, `24-bookworm`, `24-trixie` |
+| 22 | `22`, `22-bookworm`, `22-bullseye` |
 
-```
-docker build --progress plain -t krosan89/node-rust:20 -t krosan89/node-rust:latest .
-docker push krosan89/node-rust:20
-```
