@@ -11,16 +11,26 @@ Package will be built at least once a month with a Github Action to ensure lates
 
 Dockerhub Image: https://hub.docker.com/r/krosan89/node-rust
 
+## Available Tags
+
+| Node | Tags |
+| ---- | ---- |
+| 26 | `26`, `26-bookworm`, `26-trixie` |
+| 24 | `24`, `24-bookworm`, `24-trixie` |
+| 22 | `22`, `22-bookworm`, `22-bullseye` |
+
 ## Build Image Manually
-### Node 18
-```
-docker build --progress plain -t krosan89/node-rust:18 .
-docker push krosan89/node-rust:18
-```
 
-### Node 20
+Each version lives in its own folder (e.g. `26/`, `24-trixie/`). Build from that folder:
 
 ```
-docker build --progress plain -t krosan89/node-rust:20 -t krosan89/node-rust:latest .
-docker push krosan89/node-rust:20
+docker build --progress plain -t krosan89/node-rust:26 26/
+docker push krosan89/node-rust:26
+```
+
+Variants work the same way, e.g. `24-trixie`:
+
+```
+docker build --progress plain -t krosan89/node-rust:24-trixie 24-trixie/
+docker push krosan89/node-rust:24-trixie
 ```
