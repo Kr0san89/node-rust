@@ -19,3 +19,18 @@ Dockerhub Image: https://hub.docker.com/r/krosan89/node-rust
 | 24 | `24`, `24-bookworm`, `24-trixie` |
 | 22 | `22`, `22-bookworm`, `22-bullseye` |
 
+## Build Image Manually
+
+Each version lives in its own folder (e.g. `26/`, `24-trixie/`). Build from that folder:
+
+```
+docker build --progress plain -t krosan89/node-rust:26 26/
+docker push krosan89/node-rust:26
+```
+
+Variants work the same way, e.g. `24-trixie`:
+
+```
+docker build --progress plain -t krosan89/node-rust:24-trixie 24-trixie/
+docker push krosan89/node-rust:24-trixie
+```
